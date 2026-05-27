@@ -1,0 +1,17 @@
+# Optional: deploy backend from Render dashboard using this blueprint
+services:
+  - type: web
+    name: community-village-api
+    runtime: node
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGODB_URI
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: FRONTEND_URL
+        sync: false
