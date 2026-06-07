@@ -7,7 +7,7 @@ const Announcement = require('../models/Announcement');
 
 const seedData = async () => {
   try {
-    await mongoose.connect(process.env.MONGODB_URI || 'mongodb://127.0.0.1:27017/community_village');
+    await mongoose.connect(process.env.MONGODB_URI || 'mongodb://127.0.0.1:27017/changath_family');
     console.log('Connected to MongoDB for seeding...');
 
     await Promise.all([
@@ -18,8 +18,8 @@ const seedData = async () => {
     ]);
 
     const admin = await Admin.create({
-      name: 'Village Administrator',
-      email: 'admin@barbuoy.ss',
+      name: 'family Administrator',
+      email: 'admin@family.cg',
       phone: '+211900000001',
       password: 'admin123',
       role: 'SuperAdmin',
@@ -27,17 +27,17 @@ const seedData = async () => {
 
     await Member.create([
       {
-        name: 'Demo Community Member',
-        email: 'member@barbuoy.ss',
+        name: 'Changath family Member',
+        email: 'member@family.cg',
         phone: '+211900000002',
-        village: 'Bar Buoy',
+        changath: 'family',
         password: 'member123',
       },
       {
-        name: 'Akuol Deng',
-        email: 'akuol@barbuoy.ss',
+        name: 'Buom Kuol',
+        email: 'buom@family.cg',
         phone: '+211900000003',
-        village: 'Bar Buoy',
+        family: 'changath',
         password: 'member123',
       },
     ]);
@@ -67,9 +67,9 @@ const seedData = async () => {
         datePosted: new Date(Date.now() - 86400000),
       },
       {
-        title: 'Community Meeting on Water Project',
+        title: 'family Meeting on Water Project',
         content:
-          'There will be a village meeting this Saturday at 10:00 AM at the community hall to discuss the new borehole water project funded by the local government.',
+          'There will be a family meeting this Saturday at 10:00 AM at the family hall to discuss the new borehole water project funded by the local government.',
         category: 'Governance',
         postedByAdmin: admin._id,
         datePosted: new Date(Date.now() - 172800000),
@@ -77,7 +77,7 @@ const seedData = async () => {
       {
         title: 'Weekly Market Price Update',
         content:
-          'Current prices at Bar Buoy market: Maize 150 SSP/kg, Sorghum 120 SSP/kg, Groundnuts 300 SSP/kg, Fresh fish 500 SSP/kg. Prices updated every Monday.',
+          'Current prices at changath market: Maize 150 SSP/kg, Sorghum 120 SSP/kg, Groundnuts 300 SSP/kg, Fresh fish 500 SSP/kg. Prices updated every Monday.',
         category: 'Market',
         postedByAdmin: admin._id,
         datePosted: new Date(Date.now() - 259200000),
@@ -94,10 +94,10 @@ const seedData = async () => {
 
     console.log('\n✅ Database seeded successfully!\n');
     console.log('Admin login:');
-    console.log('  Email:    admin@barbuoy.ss');
+    console.log('  Email:    admin@family.cg');
     console.log('  Password: admin123\n');
     console.log('Member login:');
-    console.log('  Email:    member@barbuoy.ss');
+    console.log('  Email:    member@family');
     console.log('  Password: member123\n');
     console.log(`Categories created: ${categories.length}`);
 

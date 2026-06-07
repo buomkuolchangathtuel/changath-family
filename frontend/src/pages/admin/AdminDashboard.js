@@ -21,15 +21,15 @@ const AdminDashboard = () => {
       <div className="admin-page-header">
         <div>
           <h1>Admin Dashboard</h1>
-          <p style={{ color: 'var(--color-text-muted)' }}>Bar Buoy Village Community Information System</p>
+          <p style={{ color: 'var(--color-text-muted)' }}>Changath Family Information System</p>
         </div>
       </div>
 
       <div className="grid-4" style={{ marginBottom: '2rem' }}>
         {[
-          { label: 'Community Members', value: stats?.members || 0, link: '/admin/members' },
+          { label: 'Family  Members', value: stats?.members || 0, link: '/admin/members' },
           { label: 'Announcements', value: stats?.announcements || 0, link: '/admin/announcements' },
-          { label: 'Community Reports', value: stats?.reports || 0, link: '/admin/reports' },
+          { label: 'Family  Reports', value: stats?.reports || 0, link: '/admin/reports' },
           { label: 'Pending Reports', value: stats?.pendingReports || 0, link: '/admin/reports', accent: true },
         ].map((s) => (
           <Link key={s.label} to={s.link} style={{ textDecoration: 'none' }}>

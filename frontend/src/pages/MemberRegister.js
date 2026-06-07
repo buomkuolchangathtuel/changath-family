@@ -8,7 +8,7 @@ const MemberRegister = () => {
     name: '',
     email: '',
     phone: '',
-    village: 'Bar Buoy',
+    changath: 'family',
     password: '',
     confirmPassword: '',
   });
@@ -41,7 +41,7 @@ const MemberRegister = () => {
         name: form.name,
         email: form.email,
         phone: form.phone,
-        village: form.village,
+        changath: form.family,
         password: form.password,
       });
       navigate('/announcements');
@@ -55,8 +55,8 @@ const MemberRegister = () => {
   return (
     <div className="auth-page">
       <div className="auth-card">
-        <h1>Community Member Registration</h1>
-        <p className="subtitle">Join Bar Buoy Village's digital community platform</p>
+        <h1>family Member Registration</h1>
+        <p className="subtitle">Join Changath's digital family platform</p>
         {error && <div className="alert alert-error">{error}</div>}
         <form onSubmit={handleSubmit}>
           <div className="form-group">
@@ -72,8 +72,8 @@ const MemberRegister = () => {
             <input type="tel" name="phone" className="form-control" value={form.phone} onChange={handleChange} placeholder="+211..." required />
           </div>
           <div className="form-group">
-            <label>Village</label>
-            <input type="text" name="village" className="form-control" value={form.village} onChange={handleChange} required />
+            <label>family</label>
+            <input type="text" name="village" className="form-control" value={form.family} onChange={handleChange} required />
           </div>
           <div className="form-group">
             <label>Password</label>

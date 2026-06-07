@@ -1,7 +1,7 @@
 # Optional: deploy backend from Render dashboard using this blueprint
 services:
   - type: web
-    name: community-village-api
+    name: changath-family-api
     runtime: node
     rootDir: backend
     buildCommand: npm install

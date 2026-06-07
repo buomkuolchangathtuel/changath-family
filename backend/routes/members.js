@@ -33,7 +33,7 @@ router.delete('/:id', protect, adminOnly, async (req, res) => {
       return res.status(404).json({ message: 'Member not found' });
     }
 
-    await logActivity(req.admin._id, 'Removed community member', member.name);
+    await logActivity(req.admin._id, 'Removed family member', member.name);
     await member.deleteOne();
     res.json({ message: 'Member removed successfully' });
   } catch (error) {

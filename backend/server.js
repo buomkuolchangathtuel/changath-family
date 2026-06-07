@@ -38,8 +38,8 @@ app.use(express.urlencoded({ extended: true }));
 app.get('/api/health', (req, res) => {
   res.json({
     status: 'ok',
-    message: 'Community Information System API is running',
-    village: 'Bar Buoy Village, South Sudan',
+    message: 'family Information System API is running',
+    family: 'changath family, South Sudan',
   });
 });
 
@@ -64,5 +64,5 @@ app.use((err, req, res, next) => {
 const PORT = process.env.PORT || 5000;
 
 app.listen(PORT, () => {
-  console.log(`Community Village API running on port ${PORT}`);
+  console.log(`changath family API running on port ${PORT}`);
 });

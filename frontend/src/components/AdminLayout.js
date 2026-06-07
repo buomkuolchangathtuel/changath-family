@@ -9,7 +9,7 @@ const AdminLayout = () => (
       <ul className="admin-nav">
         <li><NavLink to="/admin" end>📊 Dashboard</NavLink></li>
         <li><NavLink to="/admin/announcements">📢 Announcements</NavLink></li>
-        <li><NavLink to="/admin/reports">📋 Community Reports</NavLink></li>
+        <li><NavLink to="/admin/reports">📋 Family Reports</NavLink></li>
         <li><NavLink to="/admin/members">👥 Members</NavLink></li>
         <li><NavLink to="/admin/categories">🏷️ Categories</NavLink></li>
         <li><NavLink to="/admin/activity">📝 Activity Logs</NavLink></li>

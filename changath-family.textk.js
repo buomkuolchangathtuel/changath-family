@@ -1,6 +1,6 @@
 const mongoose = require('mongoose');
 
-const communityReportSchema = new mongoose.Schema(
+const familyReportSchema = new mongoose.Schema(
   {
     member: { type: mongoose.Schema.Types.ObjectId, ref: 'Member', required: true },
     issueTitle: { type: String, required: true, trim: true },
@@ -17,4 +17,4 @@ const communityReportSchema = new mongoose.Schema(
   { timestamps: true }
 );
 
-module.exports = mongoose.model('CommunityReport', communityReportSchema);
+module.exports = mongoose.model('familyReport', familyReportSchema);

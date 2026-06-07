@@ -31,8 +31,8 @@ const Navbar = () => {
         <Link to="/" className="navbar-brand" onClick={() => setMenuOpen(false)}>
           <div className="brand-icon">🏘️</div>
           <div className="brand-text">
-            <h1>Bar Buoy CIS</h1>
-            <span>Community Information System</span>
+            <h1>changath family</h1>
+            <span>changath family Information System</span>
           </div>
         </Link>
 

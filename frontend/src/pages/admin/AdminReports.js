@@ -61,7 +61,7 @@ const AdminReports = () => {
               <tr>
                 <th>Issue</th>
                 <th>Member</th>
-                <th>Village</th>
+                <th>Family</th>
                 <th>Status</th>
                 <th>Date</th>
                 <th>Actions</th>
@@ -78,7 +78,7 @@ const AdminReports = () => {
                       <br /><small style={{ color: 'var(--color-text-muted)' }}>{r.description?.slice(0, 60)}...</small>
                     </td>
                     <td>{r.member?.name}<br /><small>{r.member?.email}</small></td>
-                    <td>{r.member?.village}</td>
+                    <td>{r.member?.Family}</td>
                     <td><StatusBadge status={r.status} /></td>
                     <td>{new Date(r.dateSubmitted).toLocaleDateString()}</td>
                     <td className="action-buttons">

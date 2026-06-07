@@ -39,7 +39,7 @@ const Announcements = () => {
   return (
     <div className="container" style={{ padding: '2rem 0 4rem' }}>
       <div className="page-header">
-        <h1>Community Announcement Board</h1>
+        <h1>Family Announcement Board</h1>
         <p>Browse health alerts, agricultural advisories, governance updates, and market information</p>
       </div>
 

@@ -18,7 +18,7 @@ const ReportIssue = () => {
 
     try {
       await api.post('/reports', form);
-      setSuccess('Your report has been submitted successfully. Community leaders will review it soon.');
+      setSuccess('Your report has been submitted successfully. family leaders will review it soon.');
       setForm({ issueTitle: '', description: '' });
       setTimeout(() => navigate('/my-reports'), 2000);
     } catch (err) {
@@ -31,8 +31,8 @@ const ReportIssue = () => {
   return (
     <div className="container" style={{ padding: '2rem 0 4rem' }}>
       <div className="page-header">
-        <h1>Report a Community Issue</h1>
-        <p>Submit issues that require attention from village administrators</p>
+        <h1>Report a Family Issue</h1>
+        <p>Submit issues that require attention from family  administrators</p>
       </div>
 
       <div className="card report-form-card">

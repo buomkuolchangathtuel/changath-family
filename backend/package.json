@@ -1,7 +1,7 @@
 {
-  "name": "community-village-backend",
+  "name": "changath-family-backend",
   "version": "1.0.0",
-  "description": "Community Information System API for Bar Buoy Village",
+  "description": "family Information System API for changath family",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",

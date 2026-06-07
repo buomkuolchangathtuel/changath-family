@@ -27,7 +27,7 @@ const AdminMembers = () => {
   return (
     <>
       <div className="admin-page-header">
-        <h1>Community Members</h1>
+        <h1>Family  Members</h1>
         <span style={{ color: 'var(--color-text-muted)' }}>{members.length} registered members</span>
       </div>
 
@@ -39,7 +39,7 @@ const AdminMembers = () => {
                 <th>Name</th>
                 <th>Email</th>
                 <th>Phone</th>
-                <th>Village</th>
+                <th>Family</th>
                 <th>Joined</th>
                 <th>Actions</th>
               </tr>
@@ -50,7 +50,7 @@ const AdminMembers = () => {
                   <td><strong>{m.name}</strong></td>
                   <td>{m.email}</td>
                   <td>{m.phone}</td>
-                  <td>{m.village}</td>
+                  <td>{m.Famiy}</td>
                   <td>{new Date(m.createdAt).toLocaleDateString()}</td>
                   <td>
                     <button className="btn btn-danger btn-sm" onClick={() => handleDelete(m._id, m.name)}>Remove</button>

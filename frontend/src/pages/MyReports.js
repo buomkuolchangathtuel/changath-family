@@ -19,7 +19,7 @@ const MyReports = () => {
     <div className="container" style={{ padding: '2rem 0 4rem' }}>
       <div className="page-header" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: '1rem' }}>
         <div>
-          <h1>My Community Reports</h1>
+          <h1>My family Reports</h1>
           <p>Track the status of issues you have reported</p>
         </div>
         <Link to="/report" className="btn btn-primary">+ New Report</Link>
@@ -31,7 +31,7 @@ const MyReports = () => {
         ) : reports.length === 0 ? (
           <div className="empty-state">
             <h3>No reports submitted yet</h3>
-            <p>Report community issues to help village leaders take action.</p>
+            <p>Report family issues to help changath leaders take action.</p>
             <Link to="/report" className="btn btn-primary" style={{ marginTop: '1rem' }}>Submit a Report</Link>
           </div>
         ) : (

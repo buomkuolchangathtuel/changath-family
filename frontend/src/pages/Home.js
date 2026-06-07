@@ -26,17 +26,17 @@ const Home = () => {
     <>
       <section className="hero">
         <div className="container hero-content">
-          <h1>Welcome to Bar Buoy Community Information System</h1>
+          <h1>Welcome to Changath Family Information System</h1>
           <p>
             Stay informed with timely health alerts, agricultural advisories, governance updates,
-            and market prices — all in one trusted digital platform for our village.
+            and market prices — all in one trusted digital platform for our family.
           </p>
           <div className="hero-actions">
             <Link to="/announcements" className="btn btn-accent btn-lg">
               Browse Announcements
             </Link>
             <Link to="/register" className="btn btn-secondary btn-lg">
-              Join the Community
+              Join the family
             </Link>
           </div>
         </div>
@@ -45,14 +45,14 @@ const Home = () => {
       <section className="features-section">
         <div className="container">
           <div className="section-title">
-            <h2>How We Serve Our Community</h2>
-            <p>Digital tools designed for rural villages in South Sudan</p>
+            <h2>How We Serve Our Family</h2>
+            <p>Digital tools designed for Changath Family in South Sudan</p>
           </div>
           <div className="grid-4">
             {[
               { icon: '🏥', title: 'Health Alerts', desc: 'Timely disease prevention and clinic information' },
               { icon: '🌾', title: 'Agriculture', desc: 'Farming advisories, weather, and crop guidance' },
-              { icon: '🏛️', title: 'Governance', desc: 'Government and community meeting announcements' },
+              { icon: '🏛️', title: 'Governance', desc: 'Government and Family meeting announcements' },
               { icon: '🛒', title: 'Market Prices', desc: 'Weekly market updates and trade opportunities' },
             ].map((f) => (
               <div key={f.title} className="card feature-card">
@@ -68,7 +68,7 @@ const Home = () => {
       <section className="container" style={{ paddingBottom: '4rem' }}>
         <div className="section-title">
           <h2>Latest Announcements</h2>
-          <p>Recent updates from community leaders</p>
+          <p>Recent updates from Changath leaders</p>
         </div>
 
         {loading ? (
@@ -76,7 +76,7 @@ const Home = () => {
         ) : announcements.length === 0 ? (
           <div className="empty-state">
             <h3>No announcements yet</h3>
-            <p>Check back soon for community updates.</p>
+            <p>Check back soon for family updates.</p>
           </div>
         ) : (
           <div className="announcement-grid">

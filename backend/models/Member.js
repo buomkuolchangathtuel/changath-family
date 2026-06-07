@@ -6,7 +6,7 @@ const memberSchema = new mongoose.Schema(
     name: { type: String, required: true, trim: true },
     email: { type: String, required: true, unique: true, lowercase: true, trim: true },
     phone: { type: String, required: true, trim: true },
-    village: { type: String, required: true, default: 'Bar Buoy' },
+    family: { type: String, required: true, default: 'changath' },
     password: { type: String, required: true, minlength: 6 },
   },
   { timestamps: true }

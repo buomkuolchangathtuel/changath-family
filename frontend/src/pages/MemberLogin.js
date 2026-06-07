@@ -33,7 +33,7 @@ const MemberLogin = () => {
     <div className="auth-page">
       <div className="auth-card">
         <h1>Member Login</h1>
-        <p className="subtitle">Access your Bar Buoy Village community account</p>
+        <p className="subtitle">Access your Changath Family account</p> 
         {error && <div className="alert alert-error">{error}</div>}
         <form onSubmit={handleSubmit}>
           <div className="form-group">
@@ -43,7 +43,7 @@ const MemberLogin = () => {
               className="form-control"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              placeholder="member@barbuoy.ss"
+              placeholder="member@family.cg"
               required
             />
           </div>

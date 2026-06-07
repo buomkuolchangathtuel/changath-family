@@ -15,7 +15,7 @@ const generateToken = (id, role) => {
 // Member registration
 router.post('/member/register', async (req, res) => {
   try {
-    const { name, email, phone, village, password } = req.body;
+    const { name, email, phone, family, password } = req.body;
 
     if (!name || !email || !phone || !password) {
       return res.status(400).json({ message: 'Please provide all required fields' });
@@ -27,19 +27,19 @@ router.post('/member/register', async (req, res) => {
     }
 
     const member = await Member.create({
-      name,
-      email,
-      phone,
-      village: village || 'Bar Buoy',
-      password,
-    });
+  name,
+  email,
+  phone,
+  changath: family || 'Changathh',
+  password,
+});
 
     res.status(201).json({
       _id: member._id,
       name: member.name,
       email: member.email,
       phone: member.phone,
-      village: member.village,
+      changath: member.family,
       token: generateToken(member._id, 'member'),
       role: 'member',
     });
@@ -63,7 +63,7 @@ router.post('/member/login', async (req, res) => {
       name: member.name,
       email: member.email,
       phone: member.phone,
-      village: member.village,
+      changath: member.family,
       token: generateToken(member._id, 'member'),
       role: 'member',
     });
@@ -114,7 +114,7 @@ router.get('/me', protect, async (req, res) => {
     name: req.member.name,
     email: req.member.email,
     phone: req.member.phone,
-    village: req.member.village,
+    changath: req.member.family,
     role: 'member',
   });
 });
