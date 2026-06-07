@@ -8,7 +8,7 @@ const MemberRegister = () => {
     name: '',
     email: '',
     phone: '',
-    changath: 'family',
+    family: '',
     password: '',
     confirmPassword: '',
   });
@@ -41,7 +41,7 @@ const MemberRegister = () => {
         name: form.name,
         email: form.email,
         phone: form.phone,
-        changath: form.family,
+        family: form.family,
         password: form.password,
       });
       navigate('/announcements');
@@ -72,8 +72,8 @@ const MemberRegister = () => {
             <input type="tel" name="phone" className="form-control" value={form.phone} onChange={handleChange} placeholder="+211..." required />
           </div>
           <div className="form-group">
-            <label>family</label>
-            <input type="text" name="village" className="form-control" value={form.family} onChange={handleChange} required />
+            <label>Family</label>
+            <input type="text" name="family" className="form-control" value={form.family} onChange={handleChange} required />
           </div>
           <div className="form-group">
             <label>Password</label>

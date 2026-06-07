@@ -27,12 +27,12 @@ router.post('/member/register', async (req, res) => {
     }
 
     const member = await Member.create({
-  name,
-  email,
-  phone,
-  changath: family || 'Changathh',
-  password,
-});
+      name,
+      email: email.toLowerCase(),
+      phone,
+      family: family || 'Changathh',
+      password,
+    });
 
     res.status(201).json({
       _id: member._id,

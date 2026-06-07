@@ -97,7 +97,7 @@ const seedData = async () => {
     console.log('  Email:    admin@family.cg');
     console.log('  Password: admin123\n');
     console.log('Member login:');
-    console.log('  Email:    member@family');
+    console.log('  Email:    member@family.cg');
     console.log('  Password: member123\n');
     console.log(`Categories created: ${categories.length}`);
 
