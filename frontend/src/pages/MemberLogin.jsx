@@ -23,7 +23,10 @@ const MemberLogin = () => {
       await loginMember(email, password);
       navigate('/announcements');
     } catch (err) {
-      setError(err.response?.data?.message || 'Login failed. Please try again.');
+      setError(
+        err.response?.data?.message ||
+          'Login failed because the backend API is not reachable. Make sure the backend is running on http://localhost:5000.'
+      );
     } finally {
       setLoading(false);
     }

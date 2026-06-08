@@ -129,21 +129,21 @@ npm run seed
 ### Step C — Deploy frontend on Vercel
 
 1. https://vercel.com — sign up with GitHub.  
-2. **Add New Project** → import `community-village` repo.  
+2. **Add New Project** → import `changath-family` repo.  
 3. Settings:
 
 | Setting | Value |
 |---------|--------|
-| **Framework Preset** | Create React App |
+| **Framework Preset** | Vite |
 | **Root Directory** | `frontend` |
 | **Build Command** | `npm run build` |
-| **Output Directory** | `build` |
+| **Output Directory** | `dist` |
 
 4. **Environment variables:**
 
 | Key | Value |
 |-----|--------|
-| `REACT_APP_API_URL` | `https://YOUR-API.onrender.com/api` |
+| `VITE_API_URL` | `https://YOUR-API.onrender.com/api` |
 
 (use your real Render URL from Step B)
 
@@ -194,7 +194,7 @@ https://community-village.vercel.app
 
 | Problem | Fix |
 |---------|-----|
-| Frontend loads but no data | Check `REACT_APP_API_URL` on Vercel; redeploy frontend |
+| Frontend loads but no data | Check `VITE_API_URL` on Vercel; redeploy frontend |
 | CORS error in browser | Set `FRONTEND_URL` on Render to exact Vercel URL |
 | Login fails | Run seed on Atlas; check `MONGODB_URI` on Render |
 | API slow first time | Normal on Render free tier (cold start) |
@@ -207,7 +207,7 @@ https://community-village.vercel.app
 - [ ] MongoDB Atlas cluster + connection string  
 - [ ] Backend live on Render + `/api/health` works  
 - [ ] Database seeded  
-- [ ] Frontend on Vercel with `REACT_APP_API_URL`  
+- [ ] Frontend on Vercel with `VITE_API_URL`  
 - [ ] `FRONTEND_URL` set on Render  
 - [ ] Test login on live URL  
 

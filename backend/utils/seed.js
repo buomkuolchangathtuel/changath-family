@@ -7,7 +7,8 @@ const Announcement = require('../models/Announcement');
 
 const seedData = async () => {
   try {
-    await mongoose.connect(process.env.MONGODB_URI || 'mongodb://127.0.0.1:27017/changath_family');
+    const mongoUri = process.env.MONGODB_URI || process.env.DATABASE_URL || process.env.DATABASE_URI || 'mongodb://127.0.0.1:27017/changath_family';
+    await mongoose.connect(mongoUri);
     console.log('Connected to MongoDB for seeding...');
 
     await Promise.all([

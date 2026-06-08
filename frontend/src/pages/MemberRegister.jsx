@@ -46,7 +46,10 @@ const MemberRegister = () => {
       });
       navigate('/announcements');
     } catch (err) {
-      setError(err.response?.data?.message || 'Registration failed. Please try again.');
+      setError(
+        err.response?.data?.message ||
+          'Registration failed because the backend API is not reachable. Make sure the backend is running on http://localhost:5000.'
+      );
     } finally {
       setLoading(false);
     }

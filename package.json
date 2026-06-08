@@ -1,4 +1,10 @@
 {
+  "scripts": {
+    "dev": "npm run backend",
+    "backend": "npm --prefix backend run dev",
+    "frontend": "npm --prefix frontend start",
+    "build:frontend": "npm --prefix frontend run build"
+  },
   "dependencies": {
     "bcryptjs": "^3.0.3",
     "cors": "^2.8.6"
